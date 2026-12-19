@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="browser_title">Web Browser</string>
+    <string name="browser_url_hint">Enter https:// URL or search query</string>
+    <string name="browser_go">Go</string>
+    <string name="browser_back">Back</string>
+    <string name="browser_forward">Forward</string>
+    <string name="browser_refresh">Refresh</string>
+    <string name="browser_home">Home</string>
+    <string name="browser_fullscreen">Toggle Fullscreen</string>
+    <string name="browser_blocked_scheme">Blocked unsafe URL. Only HTTPS URLs are allowed.</string>
+</resources>

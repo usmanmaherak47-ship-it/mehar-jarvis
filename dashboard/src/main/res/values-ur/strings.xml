@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="brand_title">مہر جاروس اے آئی</string>
+    <string name="brand_subtitle">آپ کا ذاتی اے آئی اسسٹنٹ</string>
+    <string name="hero_greeting">السلام علیکم، میں مہر جاروس اے آئی ہوں۔</string>
+    <string name="hero_subtitle">آپ کا ذاتی اے آئی اسسٹنٹ۔</string>
+    <string name="prompt_hint">مہر جاروس اے آئی سے کچھ بھی پوچھیں یا بولیں…</string>
+    <string name="cd_open_drawer">نیویگیشن مینو کھولیں</string>
+    <string name="cd_notifications">اطلاعات</string>
+    <string name="cd_settings">ترتیبات</string>
+    <string name="cd_owner_profile">مالک کا پروفائل</string>
+    <string name="cd_mic_toggle">مائیکروفون آن یا آف کریں</string>
+    <string name="cd_chat_history">گفتگو کی تاریخ</string>
+    <string name="cd_send_message">پیغام بھیجیں</string>
+    <string name="status_system_ready">سسٹم: تیار</string>
+    <string name="status_system_standby">سسٹم: اسٹینڈ بائی</string>
+    <string name="status_brain_unconfigured">اے آئی برین: سیٹ اپ درکار</string>
+    <string name="status_brain_key_saved">اے آئی برین: کی محفوظ ہے</string>
+    <string name="status_network_online">نیٹ ورک: آن لائن</string>
+    <string name="status_network_offline">نیٹ ورک: آف لائن</string>
+    <string name="server_card_title">مہر جاروس سرور</string>
+    <string name="server_status_disconnected">منسلک نہیں (سیٹ اپ درکار)</string>
+    <string name="server_status_key_saved">اے پی آئی کی محفوظ ہے (تصدیق نہیں ہوئی)</string>
+    <string name="owner_locked_title">مالک کی میموری مقفل ہے</string>
+    <string name="owner_locked_desc">مرکزی مالک میموری دیکھنے کے لیے تصدیق کریں۔</string>
+    <string name="owner_unlock_action">سیشن ان لاک کریں</string>
+    <string name="owner_lock_action">سیشن لاک کریں</string>
+    <string name="phase_pending_badge">انضمام منسلک نہیں</string>
+    <string name="open_browser_workspace">براؤزر ورک اسپیس کھولیں</string>
+    <string name="orb_loading">تھری ڈی اے آئی کور لوڈ ہو رہا ہے…</string>
+    <string name="orb_fallback_badge">متبادل کور فعال ہے</string>
+
+    <string name="nav_dashboard">ڈیش بورڈ</string>
+    <string name="nav_voice">وائس اسسٹنٹ</string>
+    <string name="nav_workspace">لائیو ورک اسپیس</string>
+    <string name="nav_agents">ٹولز اور ایجنٹس</string>
+    <string name="nav_browser">براؤزر</string>
+    <string name="nav_schedule">شیڈول</string>
+    <string name="nav_projects">پروجیکٹس</string>
+    <string name="nav_files">فائلیں</string>
+    <string name="nav_memory">میموری</string>
+    <string name="nav_integrations">انٹیگریشنز</string>
+    <string name="nav_settings">ترتیبات</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="browser_title">ویب براؤزر</string>
+    <string name="browser_url_hint">https:// لنک یا تلاش درج کریں</string>
+    <string name="browser_go">جائیں</string>
+    <string name="browser_back">پیچھے</string>
+    <string name="browser_forward">آگے</string>
+    <string name="browser_refresh">ریفریش</string>
+    <string name="browser_home">ہوم</string>
+    <string name="browser_fullscreen">مکمل اسکرین</string>
+    <string name="browser_blocked_scheme">غیر محفوظ لنک بلاک کر دیا گیا ہے۔ صرف https:// لنکس کی اجازت ہے۔</string>
+</resources>

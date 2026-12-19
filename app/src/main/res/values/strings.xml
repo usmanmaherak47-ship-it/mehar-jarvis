@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mehar Jarvis AI</string>
+    <string name="app_subtitle">Your Personal AI Assistant</string>
+    <string name="accessibility_service_desc">Provides user-approved accessibility automation for Mehar Jarvis AI. Password fields and sensitive financial apps are excluded.</string>
+    <string name="attribution_notice">Original JARVIS architecture credit: Tech GPTx (https://github.com/techgptx/Playlist) under TAMCL v1.0.</string>
+</resources>
