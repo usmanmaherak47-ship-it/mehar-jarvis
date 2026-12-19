@@ -81,7 +81,6 @@ class AgentTaskEngine(
     private val _tasks = kotlinx.coroutines.flow.MutableStateFlow<List<AgentTask>>(emptyList())
     val tasks: kotlinx.coroutines.flow.StateFlow<List<AgentTask>> = _tasks
 
-    @Volatile
     private val cancelled = java.util.Collections.synchronizedSet(mutableSetOf<String>())
 
     fun createTask(goal: String, steps: List<AgentStep>): Result<String> {

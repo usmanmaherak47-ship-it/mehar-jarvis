@@ -27,7 +27,7 @@ dependencies {
     implementation(project(":core-network"))
     implementation(project(":core-security"))
     implementation(project(":owner-memory"))
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    api("com.squareup.okhttp3:okhttp:4.12.0")
     implementation("com.google.code.gson:gson:2.10.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
 
