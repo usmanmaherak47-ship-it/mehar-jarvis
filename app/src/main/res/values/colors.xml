@@ -8,4 +8,12 @@
     <color name="status_online">#22C55E</color>
     <color name="text_primary">#F8FAFC</color>
     <color name="text_muted">#94A3B8</color>
+    <color name="bg_input">#141B3D</color>
+    <color name="border_subtle">#2A3566</color>
+    <color name="ic_launcher_background">#050816</color>
+    <color name="naira_red_bright">#5B8CFF</color>
+    <color name="naira_text_muted">#94A3B8</color>
+    <color name="naira_text_pink">#CBD5E1</color>
+    <color name="primary_cyan">#00E5FF</color>
+    <color name="text_subtle">#94A3B8</color>
 </resources>
