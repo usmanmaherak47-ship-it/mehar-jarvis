@@ -29,8 +29,8 @@ dependencies {
     implementation("androidx.room:room-runtime:2.6.1")
     implementation("androidx.room:room-ktx:2.6.1")
     ksp("androidx.room:room-compiler:2.6.1")
-    implementation("net.zetetic:sqlcipher-android:4.9.0@aar")
-    implementation("androidx.sqlite:sqlite:2.4.0")
+    api("net.zetetic:sqlcipher-android:4.9.0@aar")
+    api("androidx.sqlite:sqlite:2.4.0")
 
     testImplementation(project(":core-security"))
     testImplementation("junit:junit:4.13.2")
