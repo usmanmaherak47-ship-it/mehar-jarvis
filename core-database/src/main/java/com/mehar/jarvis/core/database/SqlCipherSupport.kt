@@ -18,6 +18,7 @@ object SqlCipherSupport {
         return runCatching {
             System.loadLibrary("sqlcipher")
             nativeLoaded = true
+            true
         }.getOrDefault(false)
     }
 
